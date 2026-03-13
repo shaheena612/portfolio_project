@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+            box-sizing: border-box;
+            text-decoration: none;
+            padding: 0;
+            margin: 0;
+            
+        }
+        :root{
+            --first-bg-color:#191f36;
+            --second-bg-color:#262b40;
+            --text-color:#fff;
+            --btn-color:#59b2f4;
+
+        }
+
+       
+
+        .container{
+            background-color: var(--first-bg-color);
+            padding:15px 50px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            border: 2px white solid;
+        }
+
+        .container a{
+            color: var(--text-color);
+        }
+
+        .logo{
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navbar{
+            display: flex;
+            gap: 30px;
+           
+        }
+
+        .navbar a{
+            font-weight: 500;   
+            transition: 0.3s;
+        }
+
+        .navbar a:hover{
+            color: var(--second-bg-color);
+        }
+      
+        .skill{
+             background-color: black;
+             min-height: 100vh;
+             color: var(--text-color);
+             padding-top: 10rem;
+             text-align: center;
+             gap: 1rem;
+        }
+        .skill h1{
+            margin-bottom: 3rem;
+        }
+        .contents{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 7rem;
+            margin:auto;
+            width: 80%;
+           
+        }
+        .content1{
+            margin-bottom: 2rem;
+        }
+        .content1 h3{
+            text-align: left;
+        }
+        .content1 span{
+            margin-top: -1.2rem;
+            float: right;
+            color: var(--btn-color);
+        }
+        .bar{
+             background-color: var(--text-color);
+             height: 0.5rem;
+             border-radius:0.5rem;
+             margin-top: 0.3rem;
+        }
+        .light-bar{
+            background-color: var(--btn-color);
+             height: 0.5rem;
+             border-radius:0.5rem;
+             margin-top: 0.2rem;
+
+        }
+    .python{
+        width:90%;
+    }
+    .Django{
+        width: 60%;
+    }
+    .sql{
+        width:90%;
+    }
+    .c{
+        width:90%;
+    }
+    .html{
+        width:90%;
+    }
+    .css{
+        width:90%;
+    }
+    .js{
+        width:70%;
+    }
+    .tailwindcss{
+        width: 60%;
+    }
+        
+    
+
+
+        
+        </style>
+</head>
+  <body>
+     <header class="container">
+        <a href="link" class="logo">Portfolio</a>
+    <nav class="navbar">
+            
+                <a href="link">Home</a>
+                <a href="link">about us</a>
+                <a href="link">Services</a>
+                <a href="link">Contact</a>
+            
+        </nav>
+        </header>
+        <section class="skill">
+            <h1>My Skills</h1>
+            <div class="contents">
+                <div>
+                <div class="content1">
+                      <h3>python</h3>
+                      <span>90%</span>
+                      <div class="bar">
+                      <div class="light-bar python"></div>
+                </div>
+                </div>
+                <div class="content1">
+                      <h3>Django</h3>
+                      <span>60%</span>
+                      <div class="bar">
+                      <div class="light-bar Django"></div>
+                </div>
+                </div>
+                <div class="content1">
+                      <h3>SQL</h3>
+                      <span>90%</span>
+                      <div class="bar">
+                      <div class="light-bar sql"></div>
+                </div>
+                </div>
+                <div class="content1">
+                      <h3>C</h3>
+                      <span>90%</span>
+                      <div class="bar">
+                      <div class="light-bar c"></div>
+                </div>
+                </div>
+                </div>
+                
+                <div class="content2">
+                    <div>
+                 <div class="content1">
+                    <h3>HTML</h3>
+                      <span>90%</span>
+                      <div class="bar">
+                      <div class="light-bar html"></div>
+                </div>
+                </div>
+                 <div class="content1">
+                      <h3>CSS</h3>
+                      <span>90%</span>
+                      <div class="bar">
+                      <div class="light-bar css"></div>
+                </div>
+                </div>
+                <div class="content1">
+                      <h3>JS</h3>
+                      <span>70%</span>
+                      <div class="bar">
+                      <div class="light-bar JS"></div>
+                </div>
+                </div>
+                <div class="content1">
+                      <h3>Tailwind Css</h3>
+                      <span>60%</span>
+                      <div class="bar">
+                      <div class="light-bar tailwindcss"></div>
+
+                </div>
+                </div>
+            </div>
+            </div>
+            
+
+        </section>
+    
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="">
+    <style>
+        *{
+            box-sizing: border-box;
+            text-decoration: none;
+            padding: 0;
+            margin: 0;
+            
+        }
+        :root{
+            --first-bg-color:#191f36;
+            --second-bg-color:#262b40;
+            --text-color:#fff;
+            --btn-color:#59b2f4;
+
+        }
+
+       
+
+        .container{
+            background-color: var(--first-bg-color);
+            padding:15px 50px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            border: 2px white solid;
+        }
+
+        .container a{
+            color: var(--text-color);
+        }
+
+        .logo{
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navbar{
+            display: flex;
+            gap: 30px;
+           
+        }
+
+        .navbar a{
+            font-weight: 500;   
+            transition: 0.3s;
+        }
+
+        .navbar a:hover{
+            color: var(--second-bg-color);
+        }
+    
+        .Services{
+            background-color: var(--second-bg-color);
+            padding: 7rem ;
+            min-height: 100vh;
+            color: var(--text-color);
+           
+        }
+        .Services h1{
+             text-align: center;
+             margin-bottom: 3rem;
+
+        } 
+        .Services h1 span{
+            color: var(--btn-color);
+        }
+        .services-content{
+            display: flex;
+            
+            gap: 3rem;
+           width: 90%;
+            justify-content: center;
+           
+        }
+        .services-items{
+            border: 2px solid var(--first-bg-color);
+            padding: 1rem;
+            text-align: center;
+            border-radius: 0.5rem;
+            
+        }
+        .services-items:hover{
+            outline: 2px solid var(--btn-color);
+            transform: translateY(-10px);
+
+        }
+        .services-items p{
+            margin-bottom: 3rem;
+            line-height: 2;
+        }
+        .services-items h2{
+            margin-bottom: 2rem;
+        }
+        .btn{
+            background-color: var(--btn-color);
+            border: 2px solid var(--btn-color);
+            border-radius: 0.5rem;
+            padding: 0.5rem;
+            color: var(--text-color);
+            font-size: 700;
+            font-weight: bold;
+        }
+        .btn:hover{
+            box-shadow: 0 0 10px var(--btn-color);
+        }
+        </style>
+</head>
+<body>
+    <header class="container">
+        <a href="link" class="logo">Portfolio</a>
+    <nav class="navbar">
+            
+                <a href="link">Home</a>
+                <a href="link">about us</a>
+                <a href="link">Services</a>
+                <a href="link">Contact</a>
+            
+        </nav>
+        </header>
+        <section class="Services">
+            <h1>My <span>Services</span></h1>
+        <div class="services-content">
+            <div class="services-items">
+                <i class="fa-solid fa-code"></i>
+                <h2 class="heading">Web Development</h2>
+                
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore ullam soluta a voluptatem accusantium modi placeat libero, unde at veritatis corrupti quia sequi laudantium inventore magni ipsam commodi quasi hic!</p>
+                <a href="" class="btn">Read more</a>
+            </div>
+            <div class="services-items">
+                <i class="fa-solid fa-database"></i>
+                <h2 class="heading">Database Development</h2>
+                
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore ullam soluta a voluptatem accusantium modi placeat libero, unde at veritatis corrupti quia sequi laudantium inventore magni ipsam commodi quasi hic!</p>
+                <a href="" class="btn">Read more</a>
+            </div>
+            <div class="services-items">
+                   <i class="fa-brands fa-python"></i>
+                <h2 class="heading">python Development</h2>
+             
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore ullam soluta a voluptatem accusantium modi placeat libero, unde at veritatis corrupti quia sequi laudantium inventore magni ipsam commodi quasi hic!</p>
+                <a href="" class="btn">Read more</a>
+            </div>
+        </div>
+        </section>
+</body>
+</html>
